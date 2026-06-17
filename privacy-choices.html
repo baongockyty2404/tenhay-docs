@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quyền riêng tư người dùng · Tên Hay</title>
+<style>
+  :root {
+    --bg: #FEF7ED;
+    --ink: #28191B;
+    --muted: #6B5C5E;
+    --primary: #8B1A1A;
+    --border: #E6D4C4;
+    --code-bg: #FDF1E3;
+    --success: #2E7D32;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    background: var(--bg);
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    font-size: 16px;
+  }
+  h1 { font-size: 28px; color: var(--primary); margin-top: 0; line-height: 1.3; }
+  h2 { font-size: 20px; margin-top: 32px; color: var(--ink); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  h3 { font-size: 16px; margin-top: 20px; color: var(--ink); }
+  .choice {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+  .choice h3 { margin-top: 0; }
+  .steps {
+    background: var(--code-bg);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-family: -apple-system, monospace;
+    font-size: 14px;
+    margin: 8px 0;
+  }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 4px 0; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>Quyền riêng tư người dùng — Tên Hay</h1>
+
+<div class="meta">
+  Trang này mô tả các quyền của bạn theo <strong>NĐ 13/2023/NĐ-CP</strong> và cách thực hiện chúng trong ứng dụng Tên Hay.
+</div>
+
+<h2>📥 Truy cập + Xuất dữ liệu (Right to Access)</h2>
+<div class="choice">
+  <h3>Bạn có quyền xem + tải về toàn bộ dữ liệu chúng tôi có về bạn.</h3>
+  <p>Vì Tên Hay là <strong>local-first</strong>, hầu hết dữ liệu đã nằm trên máy của bạn (Sổ Gia Đình, lịch sử score, chat).</p>
+  <div class="steps">
+    Trong app: <strong>Cài đặt → Quyền riêng tư → "Xuất dữ liệu (JSON)"</strong>
+  </div>
+  <p>Hoặc gửi yêu cầu: <a href="mailto:privacy@nextsmart.vn?subject=Yêu%20cầu%20xuất%20dữ%20liệu">privacy@nextsmart.vn</a> — chúng tôi phản hồi trong 72 giờ.</p>
+</div>
+
+<h2>✏️ Chỉnh sửa (Right to Rectification)</h2>
+<div class="choice">
+  <p>Tất cả thông tin bé / gia phả có thể chỉnh sửa trực tiếp:</p>
+  <div class="steps">
+    <strong>Sổ G.Đ</strong> → chọn bé → nút <strong>✏️ Sửa thông tin bé</strong> ở góc phải
+  </div>
+</div>
+
+<h2>🗑️ Xoá tài khoản + dữ liệu (Right to Erasure)</h2>
+<div class="choice">
+  <h3>Tuỳ chọn 1: Xoá local data (instant)</h3>
+  <div class="steps">
+    iPhone <strong>Settings → General → iPhone Storage → Tên Hay → Delete App</strong>
+  </div>
+  <p>Toàn bộ Sổ G.Đ + lịch sử + cache trên máy bạn bị xoá ngay lập tức.</p>
+
+  <h3>Tuỳ chọn 2: Xoá tài khoản cloud (nếu đã đăng nhập / bật sao lưu)</h3>
+  <div class="steps">
+    <strong>Cài đặt → Quyền riêng tư → "Xoá tài khoản"</strong>
+  </div>
+  <p>Hoặc email <a href="mailto:privacy@nextsmart.vn?subject=Yêu%20cầu%20xoá%20tài%20khoản">privacy@nextsmart.vn</a> với subject "Yêu cầu xoá tài khoản". Chúng tôi xoá vĩnh viễn trong 30 ngày.</p>
+</div>
+
+<h2>🚫 Rút lại đồng ý AI (Right to Withdraw Consent)</h2>
+<div class="choice">
+  <div class="steps">
+    <strong>Cài đặt → Quyền riêng tư → tắt "AI cá nhân hoá"</strong>
+  </div>
+  <p>App sẽ chuyển sang engine phong thủy <strong>offline</strong> (rule-based) — vẫn dùng được hầu hết tính năng, không gọi AI server.</p>
+</div>
+
+<h2>📱 Quản lý quảng cáo (Ad Tracking)</h2>
+<div class="choice">
+  <h3>Bật / tắt App Tracking Transparency (ATT)</h3>
+  <div class="steps">
+    iPhone <strong>Settings → Privacy &amp; Security → Tracking → Tên Hay</strong>
+  </div>
+  <p>Tắt → AdMob serve <strong>non-personalized ads</strong> (vẫn hiển thị nhưng không cá nhân hoá).</p>
+
+  <h3>Reset Advertising Identifier (IDFA)</h3>
+  <div class="steps">
+    iPhone <strong>Settings → Privacy &amp; Security → Tracking → Reset Advertising Identifier</strong>
+  </div>
+  <p>Xoá lịch sử quảng cáo cũ, AdMob nhìn bạn như device mới.</p>
+
+  <h3>Loại bỏ ads hoàn toàn</h3>
+  <p>Nâng cấp <strong>Premium</strong> trong app (Tôi → Nâng cấp Premium) → AdMob SDK không thu thập, không hiển thị ads.</p>
+</div>
+
+<h2>📵 Tắt crash reporting</h2>
+<div class="choice">
+  <div class="steps">
+    <strong>Cài đặt → Quyền riêng tư → tắt "Gửi báo cáo lỗi ẩn danh"</strong>
+  </div>
+  <p>Sentry sẽ không nhận crash logs từ thiết bị bạn nữa.</p>
+</div>
+
+<h2>🔐 Đăng xuất / chuyển thiết bị</h2>
+<div class="choice">
+  <p>Tên Hay anonymous-by-default. Nếu bạn không đăng nhập Apple ID, không có gì để đăng xuất.</p>
+  <p>Nếu có đăng nhập (Sign in with Apple): <strong>Cài đặt → Tôi → Đăng xuất</strong>. Dữ liệu cloud sync vẫn còn (mã hoá E2E) — bạn có thể login lại trên thiết bị khác để khôi phục.</p>
+</div>
+
+<h2>📨 Khiếu nại / Câu hỏi</h2>
+<div class="choice">
+  <ul>
+    <li><strong>Quyền riêng tư:</strong> <a href="mailto:privacy@nextsmart.vn">privacy@nextsmart.vn</a></li>
+    <li><strong>Hỗ trợ chung:</strong> <a href="mailto:support@nextsmart.vn">support@nextsmart.vn</a></li>
+    <li><strong>Cơ quan chức năng VN:</strong> Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao (A05) — Bộ Công an</li>
+  </ul>
+  <p>Phản hồi trong <strong>72 giờ làm việc</strong>, hoàn tất xử lý trong <strong>30 ngày</strong>.</p>
+</div>
+
+<footer>
+  Xem thêm: <a href="privacy.html">Chính sách Bảo mật đầy đủ</a> · © 2026 NextSmart
+</footer>
+
+</body>
+</html>

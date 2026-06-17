@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách Bảo mật · Tên Hay</title>
+<style>
+  :root {
+    --bg: #FEF7ED;
+    --ink: #28191B;
+    --muted: #6B5C5E;
+    --primary: #8B1A1A;
+    --border: #E6D4C4;
+    --code-bg: #FDF1E3;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Be Vietnam Pro", sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    background: var(--bg);
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    font-size: 16px;
+  }
+  h1 { font-size: 28px; color: var(--primary); margin-top: 0; line-height: 1.3; }
+  h2 { font-size: 22px; margin-top: 36px; color: var(--ink); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  h3 { font-size: 17px; margin-top: 24px; color: var(--ink); }
+  p, li { color: var(--ink); }
+  ul, ol { padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--code-bg); font-weight: 600; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: var(--ink); }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .meta strong { color: var(--ink); }
+  code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<h1>Chính sách Bảo mật — Ứng dụng "Tên Hay"</h1>
+
+<div class="meta">
+  <strong>Cập nhật lần cuối:</strong> 17/06/2026<br>
+  <strong>Đơn vị phát hành:</strong> NextSmart (sau đây gọi là "Chúng tôi")<br>
+  <strong>Email liên hệ:</strong> <a href="mailto:privacy@nextsmart.vn">privacy@nextsmart.vn</a>
+</div>
+
+<p>Chính sách này tham chiếu <strong>Nghị định 13/2023/NĐ-CP</strong> về bảo vệ dữ liệu cá nhân của Việt Nam và các yêu cầu công bố dữ liệu của Apple App Store.</p>
+
+<hr>
+
+<h2>1. Triết lý thiết kế — Privacy by Default</h2>
+<p>"Tên Hay" được thiết kế theo nguyên tắc <strong>local-first + zero-knowledge</strong>:</p>
+<ul>
+  <li><strong>Sổ Gia Đình lưu hoàn toàn trên máy bạn</strong> (mã hóa SQLite). Chúng tôi không có bản sao.</li>
+  <li><strong>Khi gọi AI, chỉ gửi dữ liệu ẩn danh:</strong> Họ + giới tính + năm Can Chi (dạng tổ hợp văn hóa, ví dụ "Bính Ngọ"), không gửi ngày/tháng sinh, không gửi tên đầy đủ của bé khi gợi ý.</li>
+  <li><strong>Sao lưu đám mây (tuỳ chọn) mã hóa end-to-end:</strong> Máy chủ chỉ lưu bytes đã mã hóa, <strong>chúng tôi không thể giải mã được</strong> dù muốn — bạn nắm khóa duy nhất.</li>
+</ul>
+
+<h2>2. Dữ liệu thực tế chúng tôi xử lý</h2>
+
+<h3>2.1. Dữ liệu lưu trên máy bạn (không bao giờ rời máy trừ khi bạn bật sao lưu)</h3>
+<ul>
+  <li>Họ tên bé, ngày sinh, giới tính (nếu bạn nhập vào Sổ Gia Đình)</li>
+  <li>Lịch sử gợi ý + chấm tên</li>
+  <li>Cài đặt cá nhân</li>
+</ul>
+<p>Đây là <strong>dữ liệu của bạn, trên thiết bị của bạn</strong>. Chúng tôi không can thiệp.</p>
+
+<h3>2.2. Dữ liệu gửi lên dịch vụ AI để gợi ý / chấm tên</h3>
+<p>Chỉ gồm các trường ẩn danh sau:</p>
+<table>
+  <thead><tr><th>Trường</th><th>Ví dụ</th><th>Có identify cá nhân không?</th></tr></thead>
+  <tbody>
+    <tr><td>Họ</td><td>"Nguyễn"</td><td>Không (~40% dân số VN)</td></tr>
+    <tr><td>Giới tính</td><td>"male"</td><td>Không</td></tr>
+    <tr><td>Năm Can Chi</td><td>"Bính Ngọ"</td><td>Không (hàng triệu người cùng năm)</td></tr>
+    <tr><td>Mệnh chủ</td><td>"Thủy"</td><td>Không</td></tr>
+    <tr><td>Cung mệnh</td><td>"Khảm"</td><td>Không</td></tr>
+    <tr><td>Phong cách bạn chọn</td><td>"Hiện đại"</td><td>Không</td></tr>
+  </tbody>
+</table>
+<p><strong>KHÔNG bao giờ gửi:</strong> ngày/tháng sinh chính xác, tên đầy đủ của bé, tên cha mẹ, địa chỉ, số điện thoại, vị trí, định danh thiết bị.</p>
+<p><strong>Lưu ý:</strong> Khi bạn dùng tính năng "Chấm điểm tên", chúng tôi gửi tên đầy đủ + Can Chi tới AI. Nếu đây là tên thật của bé đã sinh, đó là personal data — ứng dụng sẽ hỏi đồng ý trước.</p>
+
+<h3>2.3. Dữ liệu tài khoản</h3>
+<ul>
+  <li><strong>User ID nội bộ</strong> (UUID) do Supabase Auth cấp — không link với email/SĐT</li>
+  <li><strong>Email</strong> chỉ thu thập nếu bạn chủ động đăng nhập qua Sign in with Apple / Google (tuỳ chọn)</li>
+</ul>
+
+<h3>2.4. Dữ liệu kỹ thuật ẩn danh</h3>
+<ul>
+  <li>Crash logs (Sentry, đã strip PII)</li>
+  <li>Số lần gọi AI (ẩn danh, chỉ để áp quota free 5/ngày)</li>
+  <li>Performance metrics (launch time, hang rate) — không kèm danh tính</li>
+</ul>
+
+<h3>2.5. Dữ liệu cho quảng cáo (AdMob)</h3>
+<ul>
+  <li><strong>IDFA (Identifier for Advertisers)</strong> — chỉ sau khi bạn đồng ý ATT prompt</li>
+  <li>Impressions + clicks ads</li>
+  <li>Mục đích: Google AdMob personalize ads. Từ chối ATT → ads vẫn hiển thị nhưng không cá nhân hoá</li>
+</ul>
+
+<h3>2.6. Dữ liệu KHÔNG thu thập</h3>
+<ul>
+  <li>❌ Vị trí địa lý</li>
+  <li>❌ Danh bạ, ảnh thư viện, lịch</li>
+  <li>❌ Microphone, camera</li>
+  <li>❌ Thông tin sức khoẻ / fitness</li>
+</ul>
+
+<h2>3. Mục đích sử dụng dữ liệu</h2>
+<table>
+  <thead><tr><th>Mục đích</th><th>Dữ liệu sử dụng</th><th>Cơ sở pháp lý</th></tr></thead>
+  <tbody>
+    <tr><td>Gợi ý tên hợp phong thủy</td><td>Demographic ẩn danh</td><td>Sự đồng ý</td></tr>
+    <tr><td>Chấm điểm tên</td><td>Tên + Can Chi</td><td>Sự đồng ý rõ ràng</td></tr>
+    <tr><td>Lưu Sổ Gia Đình offline</td><td>Toàn bộ thông tin bạn nhập (trên máy bạn)</td><td>Bạn tự quản lý</td></tr>
+    <tr><td>Sao lưu đám mây (tuỳ chọn)</td><td>Bản mã hóa E2E</td><td>Sự đồng ý rõ ràng</td></tr>
+    <tr><td>Khắc phục sự cố</td><td>Crash log ẩn danh</td><td>Lợi ích chính đáng</td></tr>
+    <tr><td>Quảng cáo</td><td>IDFA (nếu đồng ý ATT)</td><td>Sự đồng ý</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Bên thứ ba xử lý dữ liệu</h2>
+
+<h3>4.1. Nhà cung cấp AI</h3>
+<ul>
+  <li><strong>Gemini (Google)</strong> — primary, máy chủ Singapore</li>
+  <li><strong>DeepSeek</strong> — fallback khi Gemini quá tải, máy chủ Trung Quốc</li>
+  <li><strong>Fal.ai</strong> — AI vẽ chân dung, máy chủ US</li>
+  <li><strong>Dữ liệu gửi:</strong> Chỉ demographic ẩn danh như mục 2.2</li>
+  <li>Bạn có thể từ chối khi onboarding → app vẫn dùng được với engine offline (rule-based)</li>
+</ul>
+
+<h3>4.2. Hạ tầng backend — Supabase</h3>
+<ul>
+  <li>Region: <strong>Singapore (ap-southeast-1)</strong></li>
+  <li>Lưu: Cache phong thủy ẩn danh, IAP entitlement, ciphertext mã hoá nếu bạn bật sao lưu</li>
+</ul>
+
+<h3>4.3. Sentry — Crash reporting</h3>
+<p>Stack trace + thiết bị, không kèm PII. Bạn có thể tắt trong Cài đặt.</p>
+
+<h3>4.4. Google AdMob — Quảng cáo</h3>
+<ul>
+  <li>IDFA + ad interaction data</li>
+  <li>Mục đích: personalize ads (chỉ khi bạn đồng ý ATT)</li>
+  <li>Premium subscription → loại bỏ hoàn toàn ads + AdMob SDK không thu thập</li>
+</ul>
+
+<h3>4.5. Apple App Store</h3>
+<p>Khi mua Premium hoặc PDF Report, Apple xử lý hoàn toàn. Chúng tôi chỉ nhận receipt ID để xác thực entitlement.</p>
+
+<h2>5. Mã hóa và bảo mật</h2>
+<ul>
+  <li><strong>Local SQLite:</strong> Mã hóa các trường nhạy cảm với Argon2id + XChaCha20-Poly1305</li>
+  <li><strong>Cloud backup (zero-knowledge):</strong> Mã hóa client-side TRƯỚC khi upload. Mất mật khẩu = mất data — chúng tôi không thể recover</li>
+  <li><strong>Transport:</strong> HTTPS / TLS 1.3</li>
+  <li><strong>Secret keys:</strong> iOS Keychain / Android Keystore qua <code>flutter_secure_storage</code></li>
+</ul>
+
+<h2>6. Thời gian lưu trữ</h2>
+<table>
+  <thead><tr><th>Loại dữ liệu</th><th>Thời gian lưu</th></tr></thead>
+  <tbody>
+    <tr><td>Sổ Gia Đình local</td><td>Đến khi bạn xóa hoặc gỡ ứng dụng</td></tr>
+    <tr><td>Cache phong thủy ẩn danh</td><td>90 ngày</td></tr>
+    <tr><td>Crash logs (Sentry)</td><td>30 ngày</td></tr>
+    <tr><td>Backup đám mây</td><td>Đến khi bạn xóa hoặc xóa tài khoản</td></tr>
+    <tr><td>Tài khoản đã xóa</td><td>Xóa vĩnh viễn trong 30 ngày</td></tr>
+  </tbody>
+</table>
+
+<h2>7. Quyền của bạn theo NĐ 13/2023</h2>
+<ol>
+  <li><strong>Quyền được biết</strong> (Điều 14) — Đọc chính sách này</li>
+  <li><strong>Quyền đồng ý / rút lại đồng ý</strong> (Điều 11-12) — Toggle "AI cá nhân hoá" trong Cài đặt</li>
+  <li><strong>Quyền truy cập</strong> (Điều 15) — Nút "Xuất dữ liệu" → tải JSON</li>
+  <li><strong>Quyền chỉnh sửa</strong> (Điều 16) — Sửa thông tin bất cứ lúc nào</li>
+  <li><strong>Quyền xóa</strong> (Điều 17) — Nút "Xóa tài khoản"</li>
+  <li><strong>Quyền hạn chế xử lý</strong> (Điều 18) — Tắt đồng bộ / AI / ads tracking</li>
+  <li><strong>Quyền khiếu nại</strong> — Email <a href="mailto:privacy@nextsmart.vn">privacy@nextsmart.vn</a> hoặc Cục An ninh mạng (A05) Bộ Công an</li>
+</ol>
+<p>Xem trang <a href="privacy-choices.html">Quyền riêng tư người dùng</a> để biết hướng dẫn cụ thể.</p>
+<p><strong>Phản hồi:</strong> Trong 72 giờ làm việc, hoàn tất trong 30 ngày.</p>
+
+<h2>8. Thay đổi chính sách</h2>
+<p>Mọi thay đổi sẽ được thông báo qua banner trong ứng dụng + email (nếu bạn đã đăng nhập và thay đổi nghiêm trọng).</p>
+
+<h2>9. Liên hệ</h2>
+<ul>
+  <li><strong>Quyền riêng tư:</strong> <a href="mailto:privacy@nextsmart.vn">privacy@nextsmart.vn</a></li>
+  <li><strong>Hỗ trợ chung:</strong> <a href="mailto:support@nextsmart.vn">support@nextsmart.vn</a></li>
+</ul>
+
+<footer>
+  Phiên bản 1.1 — Phản ánh kiến trúc local-first + zero-knowledge. © 2026 NextSmart.
+  <br><a href="privacy-choices.html">User Privacy Choices →</a>
+</footer>
+
+</body>
+</html>

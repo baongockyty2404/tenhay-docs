@@ -48,7 +48,7 @@
 <h1>Chính sách Bảo mật — Ứng dụng "Tên Hay"</h1>
 
 <div class="meta">
-  <strong>Cập nhật lần cuối:</strong> 17/06/2026<br>
+  <strong>Cập nhật lần cuối:</strong> 24/07/2026<br>
   <strong>Đơn vị phát hành:</strong> NextSmart (sau đây gọi là "Chúng tôi")<br>
   <strong>Email liên hệ:</strong> <a href="mailto:privacy@nextsmart.vn">privacy@nextsmart.vn</a>
 </div>
@@ -61,7 +61,7 @@
 <p>"Tên Hay" được thiết kế theo nguyên tắc <strong>local-first + zero-knowledge</strong>:</p>
 <ul>
   <li><strong>Sổ Gia Đình lưu hoàn toàn trên máy bạn</strong> (mã hóa SQLite). Chúng tôi không có bản sao.</li>
-  <li><strong>Khi gọi AI, chỉ gửi dữ liệu ẩn danh:</strong> Họ + giới tính + năm Can Chi (dạng tổ hợp văn hóa, ví dụ "Bính Ngọ"), không gửi ngày/tháng sinh, không gửi tên đầy đủ của bé khi gợi ý.</li>
+  <li><strong>Khi gọi AI, chỉ gửi dữ liệu ẩn danh:</strong> Họ + giới tính + năm sinh (dạng ẩn danh), không gửi ngày/tháng sinh chính xác, không gửi tên đầy đủ của bé khi gợi ý.</li>
   <li><strong>Sao lưu đám mây (tuỳ chọn) mã hóa end-to-end:</strong> Máy chủ chỉ lưu bytes đã mã hóa, <strong>chúng tôi không thể giải mã được</strong> dù muốn — bạn nắm khóa duy nhất.</li>
 </ul>
 
@@ -82,14 +82,12 @@
   <tbody>
     <tr><td>Họ</td><td>"Nguyễn"</td><td>Không (~40% dân số VN)</td></tr>
     <tr><td>Giới tính</td><td>"male"</td><td>Không</td></tr>
-    <tr><td>Năm Can Chi</td><td>"Bính Ngọ"</td><td>Không (hàng triệu người cùng năm)</td></tr>
-    <tr><td>Mệnh chủ</td><td>"Thủy"</td><td>Không</td></tr>
-    <tr><td>Cung mệnh</td><td>"Khảm"</td><td>Không</td></tr>
+    <tr><td>Năm sinh</td><td>"2026"</td><td>Không (hàng triệu người cùng năm)</td></tr>
     <tr><td>Phong cách bạn chọn</td><td>"Hiện đại"</td><td>Không</td></tr>
   </tbody>
 </table>
 <p><strong>KHÔNG bao giờ gửi:</strong> ngày/tháng sinh chính xác, tên đầy đủ của bé, tên cha mẹ, địa chỉ, số điện thoại, vị trí, định danh thiết bị.</p>
-<p><strong>Lưu ý:</strong> Khi bạn dùng tính năng "Chấm điểm tên", chúng tôi gửi tên đầy đủ + Can Chi tới AI. Nếu đây là tên thật của bé đã sinh, đó là personal data — ứng dụng sẽ hỏi đồng ý trước.</p>
+<p><strong>Lưu ý:</strong> Khi bạn dùng tính năng "Chấm điểm tên", chúng tôi gửi tên đầy đủ + năm sinh tới AI. Nếu đây là tên thật của bé đã sinh, đó là personal data — ứng dụng sẽ hỏi đồng ý trước.</p>
 
 <h3>2.3. Dữ liệu tài khoản</h3>
 <ul>
@@ -123,8 +121,8 @@
 <table>
   <thead><tr><th>Mục đích</th><th>Dữ liệu sử dụng</th><th>Cơ sở pháp lý</th></tr></thead>
   <tbody>
-    <tr><td>Gợi ý tên hợp phong thủy</td><td>Demographic ẩn danh</td><td>Sự đồng ý</td></tr>
-    <tr><td>Chấm điểm tên</td><td>Tên + Can Chi</td><td>Sự đồng ý rõ ràng</td></tr>
+    <tr><td>Gợi ý tên hay, ý nghĩa</td><td>Demographic ẩn danh</td><td>Sự đồng ý</td></tr>
+    <tr><td>Chấm điểm tên</td><td>Tên + năm sinh</td><td>Sự đồng ý rõ ràng</td></tr>
     <tr><td>Lưu Sổ Gia Đình offline</td><td>Toàn bộ thông tin bạn nhập (trên máy bạn)</td><td>Bạn tự quản lý</td></tr>
     <tr><td>Sao lưu đám mây (tuỳ chọn)</td><td>Bản mã hóa E2E</td><td>Sự đồng ý rõ ràng</td></tr>
     <tr><td>Khắc phục sự cố</td><td>Crash log ẩn danh</td><td>Lợi ích chính đáng</td></tr>
@@ -146,7 +144,7 @@
 <h3>4.2. Hạ tầng backend — Supabase</h3>
 <ul>
   <li>Region: <strong>Singapore (ap-southeast-1)</strong></li>
-  <li>Lưu: Cache phong thủy ẩn danh, IAP entitlement, ciphertext mã hoá nếu bạn bật sao lưu</li>
+  <li>Lưu: Cache gợi ý tên ẩn danh, IAP entitlement, ciphertext mã hoá nếu bạn bật sao lưu</li>
 </ul>
 
 <h3>4.3. Sentry — Crash reporting</h3>
@@ -175,7 +173,7 @@
   <thead><tr><th>Loại dữ liệu</th><th>Thời gian lưu</th></tr></thead>
   <tbody>
     <tr><td>Sổ Gia Đình local</td><td>Đến khi bạn xóa hoặc gỡ ứng dụng</td></tr>
-    <tr><td>Cache phong thủy ẩn danh</td><td>90 ngày</td></tr>
+    <tr><td>Cache gợi ý tên ẩn danh</td><td>90 ngày</td></tr>
     <tr><td>Crash logs (Sentry)</td><td>30 ngày</td></tr>
     <tr><td>Backup đám mây</td><td>Đến khi bạn xóa hoặc xóa tài khoản</td></tr>
     <tr><td>Tài khoản đã xóa</td><td>Xóa vĩnh viễn trong 30 ngày</td></tr>
